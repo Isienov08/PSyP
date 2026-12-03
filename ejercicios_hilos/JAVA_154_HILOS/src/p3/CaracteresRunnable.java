@@ -14,11 +14,11 @@ public class CaracteresRunnable implements Runnable {
     
         for (char  c = 'A'; c <= 'z' ; c++) {
             System.out.println("----------> " + c);
-            try {
-                Thread.sleep(200); // ponte a dormir (NON-RUNNING-STATE) al menos 200 ms.
-            } catch(InterruptedException ie) {
-                System.out.println("ERROR ... " + ie);
-            }
+//            try {
+//                Thread.sleep(200); // ponte a dormir (NON-RUNNING-STATE) al menos 200 ms.
+//            } catch(InterruptedException ie) {
+//                System.out.println("ERROR ... " + ie);
+//            }
         }   
     }   
 

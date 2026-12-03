@@ -18,11 +18,11 @@ public class NumerosThread extends Thread {
             
             // sleep, wait y join pueden lanzar la interrupción 
             // comprobativa: InterruptedException.
-            try {
-                Thread.sleep(100); // ponte a dormir al menos 100 ms.
-            } catch(InterruptedException ie) {
-                System.out.println("ERROR ... " + ie);
-            }
+//            try {
+//                Thread.sleep(100); // ponte a dormir al menos 100 ms.
+//            } catch(InterruptedException ie) {
+//                System.out.println("ERROR ... " + ie);
+//            }
         }
     }   
 

@@ -3,13 +3,9 @@
 // java.lang.Runnable, la cuál a su vez obliga a implementar el método
 // public void run()). Utilizar para ello la sobrecarga del constructor de
 // Thread que pide como parámetro de entrada un Runnable. 
-
 // Nota: Mediante esta técnica no se pierde la posibilidad de emplear más
 //       tarde la herencia.
-
-
 package p2;
-
 
 public class HiloRunnable {
 
@@ -18,12 +14,13 @@ public class HiloRunnable {
         // paso a paso:
         // MiRunnable mr = new MiRunnable();
         // Thread hilo = new Thread(mr);
-              
         // todo en la misma línea.
-        Thread hilo = new Thread(new MiRunnable());
+        MiRunnable mr = new MiRunnable();
+        Thread h1 = new Thread(mr);
+        Thread h2 = new Thread(mr);
         
-        // se arranca el hilo y se llama implícitamente al run() de Runnable.
-        hilo.start(); 
+        h1.start();
+        h2.start();
     }
 
 }

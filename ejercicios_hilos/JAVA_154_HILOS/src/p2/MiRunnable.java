@@ -11,6 +11,7 @@ public class MiRunnable implements Runnable {
     public void run() {
         // Lo que hará el hilo al que le asociemos este Runnable (delegación).
         System.out.println("SOY UN HILO DE EJECUCION USANDO RUNNABLE");
+        System.out.println(Thread.currentThread().getName());
     }
 
 }

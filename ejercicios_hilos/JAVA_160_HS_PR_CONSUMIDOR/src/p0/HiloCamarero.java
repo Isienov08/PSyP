@@ -73,7 +73,7 @@ public class HiloCamarero extends Thread {
                 // el Scheduler, que ya no necesita usar el recurso compartido:
                 if (vaso.estaLLeno()) {
                     System.out.println("\nEL CAMARERO DICE QUE EL VASO ESTA LLENO");                    
-                    vaso.notify(); // 1. invocar notify sobre vaso para avisar al planificador.
+                    vaso.notifyAll();// 1. invocar notify sobre vaso para avisar al planificador.
                     try {
                         vaso.wait(); // 2. invocar wait sobre vaso para entrar en estado de espera.
                                      // WAIT A DIFERENCIA DE SLEEP, SÍ SUELTA LA LLAVE.   
